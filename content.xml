@@ -1,0 +1,1419 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260516164014CKLXT6</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202605161640147OHVCZ</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Resolución de problemas matemáticos en 4º de Primaria</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Manuel Jesús García Rodríguez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Proyecto educativo de matemáticas para 4º de Primaria utilizando herramientas digitales y metodologías activas.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778942353392</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>ecb1d642-d20d-4c4d-b82c-f914110172a6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Portada</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>ecb1d642-d20d-4c4d-b82c-f914110172a6</odePageId>
+      <odeBlockId>block-1778937950471-l2hlye2vq</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>ecb1d642-d20d-4c4d-b82c-f914110172a6</odePageId>
+          <odeBlockId>block-1778937950471-l2hlye2vq</odeBlockId>
+          <odeIdeviceId>idevice-1778937950468-t7wgh77zp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;"><strong>Resolución de problemas matemáticos en 4º de Primaria</strong></h1>
+<h6>Autor: Manuel Jesús García Rodríguez</h6>
+<h6>Curso: 4º Primaria<img src="{{context_path}}/content/resources/resolucion-de-problemas.jpg" width="1366" height="768" alt="" /></h6>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778937950468-t7wgh77zp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\"><strong>Resolución de problemas matemáticos en 4º de Primaria</strong></h1>\n<h6>Autor: Manuel Jesús García Rodríguez</h6>\n<h6>Curso: 4º Primaria<img src=\"{{context_path}}/content/resources/resolucion-de-problemas.jpg\" width=\"1366\" height=\"768\" alt=\"\" /></h6>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778937343278-yfdclqvz9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del Proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del Proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778937343278-yfdclqvz9</odePageId>
+      <odeBlockId>block-1778938996748-jz74lm5ad</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937343278-yfdclqvz9</odePageId>
+          <odeBlockId>block-1778938996748-jz74lm5ad</odeBlockId>
+          <odeIdeviceId>idevice-1778938996746-uvaggllr2</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778938996746-uvaggllr2" title="" href="{{context_path}}/content/resources/69.webp" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/69.webp" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778938996746-uvaggllr2","img_1":{"img":"{{context_path}}/content/resources/69.webp","thumbnail":"{{context_path}}/content/resources/69.webp","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778937343278-yfdclqvz9</odePageId>
+      <odeBlockId>block-1778938673416-lpp37oyp6</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937343278-yfdclqvz9</odePageId>
+          <odeBlockId>block-1778938673416-lpp37oyp6</odeBlockId>
+          <odeIdeviceId>idevice-1778938673410-bqwu95e5c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h2 style="text-align: center;"><strong>Resolución de problemas matemáticos en 4º de Primaria</strong></h2>
+<h5><strong>Centro de interés o temática</strong></h5>
+<p>El proyecto está centrado en la resolución de problemas matemáticos relacionados con situaciones cercanas y cotidianas del alumnado.</p>
+<h5><strong>Nivel al que va dirigido</strong></h5>
+<p>4º de Educación Primaria.</p>
+<h5><strong>Temporalización aproximada</strong></h5>
+<p>El proyecto se desarrollará durante 9 sesiones.</p>
+<h5><strong>Materias implicadas</strong></h5>
+<p>Matemáticas y Competencia Digital.</p>
+<h5><strong>Idioma</strong></h5>
+<p>Español.</p>
+<h5><strong>Descripción general</strong></h5>
+<p>A través de este proyecto, el alumnado trabajará la resolución de problemas matemáticos mediante actividades cooperativas y el uso de herramientas digitales como Canva, Padlet y recursos interactivos.</p>
+<p>El alumnado realizará diferentes tareas en grupo e individualmente y elaborará una presentación final donde expondrá problemas matemáticos creados por ellos mismos.</p>
+<h5><strong>Justificación</strong></h5>
+<p>Este proyecto surge tras la reflexión sobre mi práctica docente y la necesidad de trabajar metodologías más activas y motivadoras en el aula.</p>
+<p>El uso de herramientas digitales favorece la participación, la autonomía y el trabajo cooperativo del alumnado. Además, permite desarrollar la competencia digital de forma responsable y adaptada a su edad.</p>
+<p>También se pretende mejorar la comprensión y resolución de problemas matemáticos mediante actividades cercanas a la realidad del alumnado y situaciones prácticas.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778938673410-bqwu95e5c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h2 style=\"text-align: center;\"><strong>Resolución de problemas matemáticos en 4º de Primaria</strong></h2>\n<h5><strong>Centro de interés o temática</strong></h5>\n<p>El proyecto está centrado en la resolución de problemas matemáticos relacionados con situaciones cercanas y cotidianas del alumnado.</p>\n<h5><strong>Nivel al que va dirigido</strong></h5>\n<p>4º de Educación Primaria.</p>\n<h5><strong>Temporalización aproximada</strong></h5>\n<p>El proyecto se desarrollará durante 9 sesiones.</p>\n<h5><strong>Materias implicadas</strong></h5>\n<p>Matemáticas y Competencia Digital.</p>\n<h5><strong>Idioma</strong></h5>\n<p>Español.</p>\n<h5><strong>Descripción general</strong></h5>\n<p>A través de este proyecto, el alumnado trabajará la resolución de problemas matemáticos mediante actividades cooperativas y el uso de herramientas digitales como Canva, Padlet y recursos interactivos.</p>\n<p>El alumnado realizará diferentes tareas en grupo e individualmente y elaborará una presentación final donde expondrá problemas matemáticos creados por ellos mismos.</p>\n<h5><strong>Justificación</strong></h5>\n<p>Este proyecto surge tras la reflexión sobre mi práctica docente y la necesidad de trabajar metodologías más activas y motivadoras en el aula.</p>\n<p>El uso de herramientas digitales favorece la participación, la autonomía y el trabajo cooperativo del alumnado. Además, permite desarrollar la competencia digital de forma responsable y adaptada a su edad.</p>\n<p>También se pretende mejorar la comprensión y resolución de problemas matemáticos mediante actividades cercanas a la realidad del alumnado y situaciones prácticas.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778937356271-ly9lvhx2r</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿Qué vamos a aprender?</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Qué vamos a aprender?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778937356271-ly9lvhx2r</odePageId>
+      <odeBlockId>block-1778939496616-tgd7xmyac</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937356271-ly9lvhx2r</odePageId>
+          <odeBlockId>block-1778939496616-tgd7xmyac</odeBlockId>
+          <odeIdeviceId>idevice-1778939496612-oam2za6vp</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778939496612-oam2za6vp" title="" href="{{context_path}}/content/resources/NEG4TCZU4VCAJNDTYFMMZMTIF4 - copia.avif" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/NEG4TCZU4VCAJNDTYFMMZMTIF4 - copia.avif" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778939496612-oam2za6vp","img_0":{"img":"{{context_path}}/content/resources/NEG4TCZU4VCAJNDTYFMMZMTIF4 - copia.avif","thumbnail":"{{context_path}}/content/resources/NEG4TCZU4VCAJNDTYFMMZMTIF4 - copia.avif","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778937356271-ly9lvhx2r</odePageId>
+      <odeBlockId>block-1778939392291-u2t4hyydr</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937356271-ly9lvhx2r</odePageId>
+          <odeBlockId>block-1778939392291-u2t4hyydr</odeBlockId>
+          <odeIdeviceId>idevice-1778939392285-vmlrkd4sz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h5>¿Qué vamos a aprender?</h5>
+<p>Durante este proyecto vamos a aprender a resolver problemas matemáticos utilizando diferentes estrategias y herramientas digitales.</p>
+<p>También trabajaremos:</p>
+<ul>
+<li>el trabajo en grupo,</li>
+<li>la participación activa,</li>
+<li>la exposición oral,</li>
+<li>y el uso responsable de la tecnología.</li>
+</ul>
+<p>Además, aprenderemos a explicar cómo resolvemos los problemas y a ayudar a nuestros compañeros durante las actividades.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778939392285-vmlrkd4sz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h5>¿Qué vamos a aprender?</h5>\n<p>Durante este proyecto vamos a aprender a resolver problemas matemáticos utilizando diferentes estrategias y herramientas digitales.</p>\n<p>También trabajaremos:</p>\n<ul>\n<li>el trabajo en grupo,</li>\n<li>la participación activa,</li>\n<li>la exposición oral,</li>\n<li>y el uso responsable de la tecnología.</li>\n</ul>\n<p>Además, aprenderemos a explicar cómo resolvemos los problemas y a ayudar a nuestros compañeros durante las actividades.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778937369811-68d0sjcfg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778937369811-68d0sjcfg</odePageId>
+      <odeBlockId>block-1778939685744-1jn8fxhy9</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937369811-68d0sjcfg</odePageId>
+          <odeBlockId>block-1778939685744-1jn8fxhy9</odeBlockId>
+          <odeIdeviceId>idevice-1778939685741-7avciuflh</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778939685741-7avciuflh" title="" href="{{context_path}}/content/resources/matematicas-para-primaria.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/matematicas-para-primaria.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778939685741-7avciuflh","img_0":{"img":"{{context_path}}/content/resources/matematicas-para-primaria.jpg","thumbnail":"{{context_path}}/content/resources/matematicas-para-primaria.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778937369811-68d0sjcfg</odePageId>
+      <odeBlockId>block-1778938347878-ppn72vc3d</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937369811-68d0sjcfg</odePageId>
+          <odeBlockId>block-1778938347878-ppn72vc3d</odeBlockId>
+          <odeIdeviceId>idevice-1778938347872-7n9ihqh64</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h5>Producto final</h5>
+<p>El alumnado realizará en pequeños grupos una presentación digital utilizando Canva.</p>
+<p>En ella deberán crear y resolver distintos problemas matemáticos relacionados con situaciones cercanas y cotidianas.</p>
+<p>Finalmente, cada grupo expondrá su trabajo al resto de compañeros explicando cómo han resuelto los problemas y qué estrategias han utilizado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778938347872-7n9ihqh64","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h5>Producto final</h5>\n<p>El alumnado realizará en pequeños grupos una presentación digital utilizando Canva.</p>\n<p>En ella deberán crear y resolver distintos problemas matemáticos relacionados con situaciones cercanas y cotidianas.</p>\n<p>Finalmente, cada grupo expondrá su trabajo al resto de compañeros explicando cómo han resuelto los problemas y qué estrategias han utilizado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778937381135-3u5bpe77k</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Seguridad Digital</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seguridad Digital</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778937381135-3u5bpe77k</odePageId>
+      <odeBlockId>block-1778939767134-z8qqgm4xx</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937381135-3u5bpe77k</odePageId>
+          <odeBlockId>block-1778939767134-z8qqgm4xx</odeBlockId>
+          <odeIdeviceId>idevice-1778939767127-k3n3a1624</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h5>Seguridad digital</h5>
+<p>Durante este proyecto utilizaremos herramientas digitales de forma segura y responsable.</p>
+<p>Es importante:</p>
+<ul>
+<li>no compartir datos personales,</li>
+<li>utilizar contraseñas seguras,</li>
+<li>respetar a los compañeros,</li>
+<li>y hacer un buen uso de internet y de las herramientas digitales.</li>
+</ul>
+<p>A continuación, se muestra una infografía con recomendaciones importantes para trabajar de forma segura.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778939767127-k3n3a1624","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h5>Seguridad digital</h5>\n<p>Durante este proyecto utilizaremos herramientas digitales de forma segura y responsable.</p>\n<p>Es importante:</p>\n<ul>\n<li>no compartir datos personales,</li>\n<li>utilizar contraseñas seguras,</li>\n<li>respetar a los compañeros,</li>\n<li>y hacer un buen uso de internet y de las herramientas digitales.</li>\n</ul>\n<p>A continuación, se muestra una infografía con recomendaciones importantes para trabajar de forma segura.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778937381135-3u5bpe77k</odePageId>
+      <odeBlockId>block-1778940239989-gzepflza8</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937381135-3u5bpe77k</odePageId>
+          <odeBlockId>block-1778940239989-gzepflza8</odeBlockId>
+          <odeIdeviceId>idevice-1778940239985-z2w1cju4s</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778940239985-z2w1cju4s" title="" href="{{context_path}}/content/resources/Infografía Educativa de Funciones del Docente en la Virtualidad Ilustrativa Beige y Verde.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Infografía Educativa de Funciones del Docente en la Virtualidad Ilustrativa Beige y Verde.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778940239985-z2w1cju4s","img_0":{"img":"{{context_path}}/content/resources/Infografía Educativa de Funciones del Docente en la Virtualidad Ilustrativa Beige y Verde.jpg","thumbnail":"{{context_path}}/content/resources/Infografía Educativa de Funciones del Docente en la Virtualidad Ilustrativa Beige y Verde.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778937392288-63k024gxg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos para el alumnado</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para el alumnado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778937392288-63k024gxg</odePageId>
+      <odeBlockId>block-1778940329410-04mkkp8s6</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937392288-63k024gxg</odePageId>
+          <odeBlockId>block-1778940329410-04mkkp8s6</odeBlockId>
+          <odeIdeviceId>idevice-1778940329407-1fayf58sd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h5>Recursos para el alumnado</h5>
+<p>En este apartado encontrarás diferentes recursos y herramientas que te ayudarán durante el proyecto.</p>
+<p>Podrás acceder a:</p>
+<ul>
+<li>vídeos explicativos,</li>
+<li>juegos matemáticos,</li>
+<li>actividades interactivas,</li>
+<li>y materiales de apoyo para resolver problemas.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778940329407-1fayf58sd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h5>Recursos para el alumnado</h5>\n<p>En este apartado encontrarás diferentes recursos y herramientas que te ayudarán durante el proyecto.</p>\n<p>Podrás acceder a:</p>\n<ul>\n<li>vídeos explicativos,</li>\n<li>juegos matemáticos,</li>\n<li>actividades interactivas,</li>\n<li>y materiales de apoyo para resolver problemas.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778937392288-63k024gxg</odePageId>
+      <odeBlockId>block-1778940449790-cbqbd30mu</odeBlockId>
+      <blockName>Sitio web externo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937392288-63k024gxg</odePageId>
+          <odeBlockId>block-1778940449790-cbqbd30mu</odeBlockId>
+          <odeIdeviceId>idevice-1778940449787-0rgj77uh0</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://padlet.com/mgarrod752/recursos-para-resolver-problemas-kn3ii2szqzl7y5tr" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778937403974-v7331rnz4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos para el profesorado</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para el profesorado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778937403974-v7331rnz4</odePageId>
+      <odeBlockId>block-1778940524801-b8x1gdx1w</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937403974-v7331rnz4</odePageId>
+          <odeBlockId>block-1778940524801-b8x1gdx1w</odeBlockId>
+          <odeIdeviceId>idevice-1778940524795-uyvbtdu57</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h5>Recursos para el profesorado</h5>
+<p>En este apartado se recopilan distintas herramientas y recursos digitales útiles para la organización del aula y el desarrollo de actividades matemáticas.</p>
+<p>También se incluyen aplicaciones y recursos digitales que facilitan la planificación y el trabajo diario docente.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778940524795-uyvbtdu57","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h5>Recursos para el profesorado</h5>\n<p>En este apartado se recopilan distintas herramientas y recursos digitales útiles para la organización del aula y el desarrollo de actividades matemáticas.</p>\n<p>También se incluyen aplicaciones y recursos digitales que facilitan la planificación y el trabajo diario docente.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778937403974-v7331rnz4</odePageId>
+      <odeBlockId>block-1778940545366-dt6ofmtoh</odeBlockId>
+      <blockName>Sitio web externo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937403974-v7331rnz4</odePageId>
+          <odeBlockId>block-1778940545366-dt6ofmtoh</odeBlockId>
+          <odeIdeviceId>idevice-1778940545364-vxrntjsc4</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://www.symbaloo.com/shared/AAAAAfyHOUMAA41-5EYhhQ==" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778937418025-fpxiv00d3</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Organización del Proyecto</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Organización del Proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778937418025-fpxiv00d3</odePageId>
+      <odeBlockId>block-1778940661291-ot39oy8y3</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937418025-fpxiv00d3</odePageId>
+          <odeBlockId>block-1778940661291-ot39oy8y3</odeBlockId>
+          <odeIdeviceId>idevice-1778940661286-jn6xdlirs</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h5>Organización del proyecto</h5>
+<p>El proyecto se desarrollará a lo largo de varias sesiones combinando actividades individuales, en parejas y en pequeños grupos.</p>
+<p>Las tareas estarán organizadas de forma progresiva para facilitar el aprendizaje y el uso de herramientas digitales de manera responsable.</p>
+<p>A continuación, se muestra la línea temporal del proyecto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778940661286-jn6xdlirs","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h5>Organización del proyecto</h5>\n<p>El proyecto se desarrollará a lo largo de varias sesiones combinando actividades individuales, en parejas y en pequeños grupos.</p>\n<p>Las tareas estarán organizadas de forma progresiva para facilitar el aprendizaje y el uso de herramientas digitales de manera responsable.</p>\n<p>A continuación, se muestra la línea temporal del proyecto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778937418025-fpxiv00d3</odePageId>
+      <odeBlockId>block-1778940705788-w9tgvtxrf</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937418025-fpxiv00d3</odePageId>
+          <odeBlockId>block-1778940705788-w9tgvtxrf</odeBlockId>
+          <odeIdeviceId>idevice-1778940705786-sa7hy86it</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778940705786-sa7hy86it" title="" href="{{context_path}}/content/resources/Documento A4 Cartel Línea de tiempo Cronológica Temporal Proceso Corporativo Azul Oscuro.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Documento A4 Cartel Línea de tiempo Cronológica Temporal Proceso Corporativo Azul Oscuro.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778940705786-sa7hy86it","img_0":{"img":"{{context_path}}/content/resources/Documento A4 Cartel Línea de tiempo Cronológica Temporal Proceso Corporativo Azul Oscuro.jpg","thumbnail":"{{context_path}}/content/resources/Documento A4 Cartel Línea de tiempo Cronológica Temporal Proceso Corporativo Azul Oscuro.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778937474166-i21f0dy0k</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Tareas y Criterios</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tareas y Criterios</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778937474166-i21f0dy0k</odePageId>
+      <odeBlockId>block-1778940754875-irranmxum</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937474166-i21f0dy0k</odePageId>
+          <odeBlockId>block-1778940754875-irranmxum</odeBlockId>
+          <odeIdeviceId>idevice-1778940754873-qvu523ryc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h5>Tareas y criterios de evaluación</h5>
+<p>A lo largo del proyecto se realizarán diferentes tareas relacionadas con la resolución de problemas matemáticos.</p>
+<p>Cada actividad estará asociada a criterios de evaluación que permitirán valorar tanto el proceso de trabajo como el resultado final.</p>
+<p><br /></p>
+<table border="1" style="width: 100%; height: 198px;">
+<tbody>
+<tr style="height: 33px;">
+<td style="width: 19.9694%; height: 33px; text-align: center;"><strong>TAREA</strong></td>
+<td style="width: 19.9694%; height: 33px; text-align: center;"><strong>CRITERIO DE EVALUACIÓN</strong></td>
+<td style="width: 19.9694%; height: 33px; text-align: center;"><strong>AGRUPAMIENTO</strong></td>
+<td style="width: 19.9694%; height: 33px; text-align: center;"><strong>TIEMPO APROXIMADO</strong></td>
+<td style="width: 19.974%; height: 33px; text-align: center;"><strong>HERRAMIENTA QUE SE LE SUGERIRÁ AL ALUMNADO</strong></td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 19.9694%; height: 33px;">Introducción a la resolución de problemas mediante un vídeo y actividad guiada. </td>
+<td style="width: 19.9694%; height: 33px;">4.2.1. Resolver problemas de la vida cotidiana utilizando operaciones básicas, comprendiendo el enunciado y seleccionando la información relevante. </td>
+<td style="width: 19.9694%; height: 33px;">Gran grupo / pequeños grupos </td>
+<td style="width: 19.9694%; height: 33px;">1 Sesión</td>
+<td style="width: 19.974%; height: 33px;">YouTube (vídeo explicativo) </td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 19.9694%; height: 33px;">Resolución de problemas en pequeños grupos, comentando el proceso seguido. </td>
+<td style="width: 19.9694%; height: 33px;">4.2.2. Aplicar estrategias de resolución de problemas, explicando de forma oral o escrita el proceso seguido y las decisiones tomadas. </td>
+<td style="width: 19.9694%; height: 33px;">Pequeños grupos</td>
+<td style="width: 19.9694%; height: 33px;">2 sesiones</td>
+<td style="width: 19.974%; height: 33px;">Ficha digital / pizarra digital</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 19.9694%; height: 33px;">Práctica de problemas mediante recursos digitales y juegos interactivos. </td>
+<td style="width: 19.9694%; height: 33px;">4.5.1. Utilizar herramientas digitales de forma guiada para el aprendizaje, desarrollando hábitos de uso responsable y adecuado.</td>
+<td style="width: 19.9694%; height: 33px;">Individual / parejas </td>
+<td style="width: 19.9694%; height: 33px;">2 sesiones</td>
+<td style="width: 19.974%; height: 33px;">Padlet / juegos online</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 19.9694%; height: 33px;">Creación de problemas matemáticos en grupo y diseño del producto final. </td>
+<td style="width: 19.9694%; height: 33px;">4.2.3. Plantear y resolver problemas relacionados con situaciones cercanas, utilizando diferentes estrategias y expresando de forma clara el proceso seguido.</td>
+<td style="width: 19.9694%; height: 33px;">Pequeños grupos</td>
+<td style="width: 19.9694%; height: 33px;">3 sesiones</td>
+<td style="width: 19.974%; height: 33px;">Canva</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 19.9694%; height: 33px;">Exposición del trabajo al resto de la clase.</td>
+<td style="width: 19.9694%; height: 33px;">4.1.3. Comunicar de forma clara y organizada ideas y procesos matemáticos, utilizando un lenguaje adecuado y apoyándose en recursos digitales.</td>
+<td style="width: 19.9694%; height: 33px;">Gran grupo</td>
+<td style="width: 19.9694%; height: 33px;">1 sesión</td>
+<td style="width: 19.974%; height: 33px;">Canva / pizarra digital</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778940754873-qvu523ryc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h5>Tareas y criterios de evaluación</h5>\n<p>A lo largo del proyecto se realizarán diferentes tareas relacionadas con la resolución de problemas matemáticos.</p>\n<p>Cada actividad estará asociada a criterios de evaluación que permitirán valorar tanto el proceso de trabajo como el resultado final.</p>\n<p><br /></p>\n<table border=\"1\" style=\"width: 100%; height: 198px;\">\n<tbody>\n<tr style=\"height: 33px;\">\n<td style=\"width: 19.9694%; height: 33px; text-align: center;\"><strong>TAREA</strong></td>\n<td style=\"width: 19.9694%; height: 33px; text-align: center;\"><strong>CRITERIO DE EVALUACIÓN</strong></td>\n<td style=\"width: 19.9694%; height: 33px; text-align: center;\"><strong>AGRUPAMIENTO</strong></td>\n<td style=\"width: 19.9694%; height: 33px; text-align: center;\"><strong>TIEMPO APROXIMADO</strong></td>\n<td style=\"width: 19.974%; height: 33px; text-align: center;\"><strong>HERRAMIENTA QUE SE LE SUGERIRÁ AL ALUMNADO</strong></td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 19.9694%; height: 33px;\">Introducción a la resolución de problemas mediante un vídeo y actividad guiada. </td>\n<td style=\"width: 19.9694%; height: 33px;\">4.2.1. Resolver problemas de la vida cotidiana utilizando operaciones básicas, comprendiendo el enunciado y seleccionando la información relevante. </td>\n<td style=\"width: 19.9694%; height: 33px;\">Gran grupo / pequeños grupos </td>\n<td style=\"width: 19.9694%; height: 33px;\">1 Sesión</td>\n<td style=\"width: 19.974%; height: 33px;\">YouTube (vídeo explicativo) </td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 19.9694%; height: 33px;\">Resolución de problemas en pequeños grupos, comentando el proceso seguido. </td>\n<td style=\"width: 19.9694%; height: 33px;\">4.2.2. Aplicar estrategias de resolución de problemas, explicando de forma oral o escrita el proceso seguido y las decisiones tomadas. </td>\n<td style=\"width: 19.9694%; height: 33px;\">Pequeños grupos</td>\n<td style=\"width: 19.9694%; height: 33px;\">2 sesiones</td>\n<td style=\"width: 19.974%; height: 33px;\">Ficha digital / pizarra digital</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 19.9694%; height: 33px;\">Práctica de problemas mediante recursos digitales y juegos interactivos. </td>\n<td style=\"width: 19.9694%; height: 33px;\">4.5.1. Utilizar herramientas digitales de forma guiada para el aprendizaje, desarrollando hábitos de uso responsable y adecuado.</td>\n<td style=\"width: 19.9694%; height: 33px;\">Individual / parejas </td>\n<td style=\"width: 19.9694%; height: 33px;\">2 sesiones</td>\n<td style=\"width: 19.974%; height: 33px;\">Padlet / juegos online</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 19.9694%; height: 33px;\">Creación de problemas matemáticos en grupo y diseño del producto final. </td>\n<td style=\"width: 19.9694%; height: 33px;\">4.2.3. Plantear y resolver problemas relacionados con situaciones cercanas, utilizando diferentes estrategias y expresando de forma clara el proceso seguido.</td>\n<td style=\"width: 19.9694%; height: 33px;\">Pequeños grupos</td>\n<td style=\"width: 19.9694%; height: 33px;\">3 sesiones</td>\n<td style=\"width: 19.974%; height: 33px;\">Canva</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 19.9694%; height: 33px;\">Exposición del trabajo al resto de la clase.</td>\n<td style=\"width: 19.9694%; height: 33px;\">4.1.3. Comunicar de forma clara y organizada ideas y procesos matemáticos, utilizando un lenguaje adecuado y apoyándose en recursos digitales.</td>\n<td style=\"width: 19.9694%; height: 33px;\">Gran grupo</td>\n<td style=\"width: 19.9694%; height: 33px;\">1 sesión</td>\n<td style=\"width: 19.974%; height: 33px;\">Canva / pizarra digital</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778937483113-w5loez89n</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778937483113-w5loez89n</odePageId>
+      <odeBlockId>block-1778941851648-9rzzib5zj</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937483113-w5loez89n</odePageId>
+          <odeBlockId>block-1778941851648-9rzzib5zj</odeBlockId>
+          <odeIdeviceId>idevice-1778941851644-acfthmo6f</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h5>Evaluación</h5>
+<p>Para evaluar el aprendizaje del alumnado se utilizarán distintos instrumentos de evaluación.</p>
+<p>Se valorará:</p>
+<ul>
+<li>la resolución de problemas,</li>
+<li>el trabajo en grupo,</li>
+<li>la participación,</li>
+<li>el uso adecuado de herramientas digitales,</li>
+<li>y la exposición del trabajo final.</li>
+</ul>
+<p>Los instrumentos utilizados serán:</p>
+<ul>
+<li>rúbrica,</li>
+<li>diana de evaluación,</li>
+<li>y cuestionario final.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778941851644-acfthmo6f","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h5>Evaluación</h5>\n<p>Para evaluar el aprendizaje del alumnado se utilizarán distintos instrumentos de evaluación.</p>\n<p>Se valorará:</p>\n<ul>\n<li>la resolución de problemas,</li>\n<li>el trabajo en grupo,</li>\n<li>la participación,</li>\n<li>el uso adecuado de herramientas digitales,</li>\n<li>y la exposición del trabajo final.</li>\n</ul>\n<p>Los instrumentos utilizados serán:</p>\n<ul>\n<li>rúbrica,</li>\n<li>diana de evaluación,</li>\n<li>y cuestionario final.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778937483113-w5loez89n</odePageId>
+      <odeBlockId>block-1778942048797-subty28lw</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937483113-w5loez89n</odePageId>
+          <odeBlockId>block-1778942048797-subty28lw</odeBlockId>
+          <odeIdeviceId>idevice-1778942048794-dhr5nqevr</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778942048794-dhr5nqevr" title="" href="{{context_path}}/content/resources/Rúbrica de Texto Expositivo Ilustrativa Naranja y Azul.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Rúbrica de Texto Expositivo Ilustrativa Naranja y Azul.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="idevice-1778942048794-dhr5nqevr" title="" href="{{context_path}}/content/resources/Rúbrica de Texto Expositivo Ilustrativa Naranja y Azul (1).jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Rúbrica de Texto Expositivo Ilustrativa Naranja y Azul (1).jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_2" class="imageContainer"> <a idevice-id="idevice-1778942048794-dhr5nqevr" title="" href="{{context_path}}/content/resources/Rúbrica de Texto Expositivo Ilustrativa Naranja y Azul (2).jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Rúbrica de Texto Expositivo Ilustrativa Naranja y Azul (2).jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778942048794-dhr5nqevr","img_0":{"img":"{{context_path}}/content/resources/Rúbrica de Texto Expositivo Ilustrativa Naranja y Azul.jpg","thumbnail":"{{context_path}}/content/resources/Rúbrica de Texto Expositivo Ilustrativa Naranja y Azul.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_1":{"img":"{{context_path}}/content/resources/Rúbrica de Texto Expositivo Ilustrativa Naranja y Azul (1).jpg","thumbnail":"{{context_path}}/content/resources/Rúbrica de Texto Expositivo Ilustrativa Naranja y Azul (1).jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_2":{"img":"{{context_path}}/content/resources/Rúbrica de Texto Expositivo Ilustrativa Naranja y Azul (2).jpg","thumbnail":"{{context_path}}/content/resources/Rúbrica de Texto Expositivo Ilustrativa Naranja y Azul (2).jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778937498283-96dmvxh5x</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía Didáctica</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía Didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778937498283-96dmvxh5x</odePageId>
+      <odeBlockId>block-1778942091989-9p6qtun04</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937498283-96dmvxh5x</odePageId>
+          <odeBlockId>block-1778942091989-9p6qtun04</odeBlockId>
+          <odeIdeviceId>idevice-1778942091987-kzc9zbt8w</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h5>Guía didáctica</h5>
+<p><strong>Nivel educativo</strong><br />4º de Educación Primaria.</p>
+<p><strong>Área</strong><br />Matemáticas.</p>
+<p><strong>Metodología</strong><br />Se utilizará una metodología activa y participativa basada en el aprendizaje cooperativo y el uso de herramientas digitales.</p>
+<p><strong>Atención a la diversidad</strong><br />Las actividades se adaptarán a las necesidades y ritmos de aprendizaje del alumnado, ofreciendo apoyo y recursos variados.</p>
+<p><strong>Herramientas digitales</strong><br />Canva, Padlet, Symbaloo y recursos interactivos online.</p>
+<p><strong>Evaluación</strong><br />La evaluación será continua y se realizará mediante diferentes instrumentos como rúbricas, dianas de evaluación y cuestionarios.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778942091987-kzc9zbt8w","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h5>Guía didáctica</h5>\n<p><strong>Nivel educativo</strong><br />4º de Educación Primaria.</p>\n<p><strong>Área</strong><br />Matemáticas.</p>\n<p><strong>Metodología</strong><br />Se utilizará una metodología activa y participativa basada en el aprendizaje cooperativo y el uso de herramientas digitales.</p>\n<p><strong>Atención a la diversidad</strong><br />Las actividades se adaptarán a las necesidades y ritmos de aprendizaje del alumnado, ofreciendo apoyo y recursos variados.</p>\n<p><strong>Herramientas digitales</strong><br />Canva, Padlet, Symbaloo y recursos interactivos online.</p>\n<p><strong>Evaluación</strong><br />La evaluación será continua y se realizará mediante diferentes instrumentos como rúbricas, dianas de evaluación y cuestionarios.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778937498283-96dmvxh5x</odePageId>
+      <odeBlockId>block-1778942173209-lcys1k6ph</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937498283-96dmvxh5x</odePageId>
+          <odeBlockId>block-1778942173209-lcys1k6ph</odeBlockId>
+          <odeIdeviceId>idevice-1778942173206-xsiovdg0k</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778942173206-xsiovdg0k" title="" href="{{context_path}}/content/resources/confundida-joven-profesora-gafas-pie-delante-pizarra-extendiendo-mano-aula_141793-105464.avif" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/confundida-joven-profesora-gafas-pie-delante-pizarra-extendiendo-mano-aula_141793-105464.avif" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778942173206-xsiovdg0k","img_0":{"img":"{{context_path}}/content/resources/confundida-joven-profesora-gafas-pie-delante-pizarra-extendiendo-mano-aula_141793-105464.avif","thumbnail":"{{context_path}}/content/resources/confundida-joven-profesora-gafas-pie-delante-pizarra-extendiendo-mano-aula_141793-105464.avif","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778937578544-7i7ziyj4c</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778937578544-7i7ziyj4c</odePageId>
+      <odeBlockId>block-1778942216179-wnjimjjd1</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937578544-7i7ziyj4c</odePageId>
+          <odeBlockId>block-1778942216179-wnjimjjd1</odeBlockId>
+          <odeIdeviceId>idevice-1778942216177-0dzxgoa21</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h5>Créditos<br /></h5>
+<p><strong>Autor</strong><br />Manuel Jesús García Rodríguez</p>
+<p><strong>Descripción</strong><br />Proyecto educativo para el trabajo de la resolución de problemas matemáticos en 4º de Educación Primaria.</p>
+<p><strong>Herramientas utilizadas</strong><br />eXeLearning, Canva, Padlet y Symbaloo.</p>
+<p><strong>Licencia</strong><br />Uso educativo y sin fines comerciales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778942216177-0dzxgoa21","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h5>Créditos<br /></h5>\n<p><strong>Autor</strong><br />Manuel Jesús García Rodríguez</p>\n<p><strong>Descripción</strong><br />Proyecto educativo para el trabajo de la resolución de problemas matemáticos en 4º de Educación Primaria.</p>\n<p><strong>Herramientas utilizadas</strong><br />eXeLearning, Canva, Padlet y Symbaloo.</p>\n<p><strong>Licencia</strong><br />Uso educativo y sin fines comerciales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778937578544-7i7ziyj4c</odePageId>
+      <odeBlockId>block-1778942286664-qxvyct8eh</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778937578544-7i7ziyj4c</odePageId>
+          <odeBlockId>block-1778942286664-qxvyct8eh</odeBlockId>
+          <odeIdeviceId>idevice-1778942286661-6u5syz368</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778942286661-6u5syz368" title="" href="{{context_path}}/content/resources/NEG4TCZU4VCAJNDTYFMMZMTIF4 - copia.avif" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/NEG4TCZU4VCAJNDTYFMMZMTIF4 - copia.avif" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778942286661-6u5syz368","img_0":{"img":"{{context_path}}/content/resources/NEG4TCZU4VCAJNDTYFMMZMTIF4 - copia.avif","thumbnail":"{{context_path}}/content/resources/NEG4TCZU4VCAJNDTYFMMZMTIF4 - copia.avif","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
